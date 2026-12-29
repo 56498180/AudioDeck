@@ -2,6 +2,9 @@
 
 ## 0.1.0
 
+- Browse large WAV files on a continuous timeline. Zoom in to see individual samples or load a spectrogram on demand.
+- Right-click the time, amplitude, or frequency scale to change its units.
+
 - Check selection duration alongside the start and end times, including submillisecond selections.
 - Reduce clicks at playback start and at the boundaries of short, discontinuous loops at normal speed.
 - Limit spectrogram and large WAV cache sizes and reuse pending reads during rapid navigation.

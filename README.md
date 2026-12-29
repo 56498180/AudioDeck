@@ -8,6 +8,14 @@ Compare waveforms, inspect spectrograms, edit WAV files, and open raw PCM. Searc
 
 ![AudioDeck showing a waveform and a spectrogram aligned on the same timeline, with level and frequency measurements below](release/spectrum-en.png)
 
+## Navigate long recordings
+
+Open a large WAV file to see the entire timeline. Scroll over the waveform to zoom in, drag the overview to move through the recording, or switch to the spectrogram to inspect a frequency range. Over Remote - SSH, AudioDeck calculates the waveform and spectrogram on the server and reads audio in chunks for playback.
+
+Right-click the time ruler to switch between seconds, minutes and seconds, or samples. Right-click the amplitude scale to see normalized values, sample values, percentages, or dBFS. The frequency scale supports Hz and kHz.
+
+Large WAV files open in read-only mode. Select a passage and export it as a WAV file to edit or transcribe it separately.
+
 ## Listen side by side
 
 1. Open a WAV file. If another player opens, right-click the file and choose **Open With… → AudioDeck**.
@@ -101,4 +109,3 @@ AudioDeck follows the VS Code display language and supports English and Simplifi
 ## License
 
 Apache License 2.0.
-
